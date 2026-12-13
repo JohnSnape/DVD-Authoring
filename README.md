@@ -7,6 +7,8 @@ This repository holds two Windows programs:
 - **Scene Splitter**: cuts an old video into one file per scene so you can clean each one up,
   then joins them back together.
 
+The [Instruction Manual](MANUAL.md) covers every feature of both programs.
+
 ## What you need
 
 - Windows 10 or 11
