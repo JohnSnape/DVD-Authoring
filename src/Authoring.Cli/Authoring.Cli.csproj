@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Authoring.Core\Authoring.Core.csproj" />
+    <ProjectReference Include="..\Authoring.Media\Authoring.Media.csproj" />
+    <ProjectReference Include="..\Authoring.Dvd\Authoring.Dvd.csproj" />
+    <ProjectReference Include="..\Authoring.Bluray\Authoring.Bluray.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

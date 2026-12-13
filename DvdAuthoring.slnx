@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Authoring.App/Authoring.App.csproj" />
+    <Project Path="src/Authoring.Bluray/Authoring.Bluray.csproj" />
+    <Project Path="src/Authoring.Cli/Authoring.Cli.csproj" />
+    <Project Path="src/Authoring.Core/Authoring.Core.csproj" />
+    <Project Path="src/Authoring.Dvd/Authoring.Dvd.csproj" />
+    <Project Path="src/Authoring.Media/Authoring.Media.csproj" />
+    <Project Path="src/SceneSplitter/SceneSplitter.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Authoring.Tests/Authoring.Tests.csproj" />
+  </Folder>
+</Solution>
